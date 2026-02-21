@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sowmiya | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Particle Background -->
+    <canvas id="particle-canvas"
+        style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none;"></canvas>
+
+    <!-- Lighting Animation -->
+    <div class="lighting-container">
+        <div class="light-beam"></div>
+    </div>
+
+    <!-- Foreground Lighting -->
+    <div class="top-lighting-container">
+        <div class="cursor-glow" id="cursor-glow"></div>
+        <div class="lighting-flash" id="lighting-flash"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo">Sowmiya<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <span class="close-btn">&times;</span>
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text fade-in-up">
+                <h3>Hello, I'm</h3>
+                <h1>Sowmiya</h1>
+                <h2>Welcome to My Portfolio</h2>
+                <p>I am a motivated individual passionate about creating impactful projects and constantly learning new
+                    technologies. Explore my work and experience below.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image fade-in-up delay-200">
+                <div class="img-wrapper">
+                    <img src="https://ui-avatars.com/api/?name=Sowmiya&background=1E90FF&color=fff&size=400&font-size=0.33"
+                        alt="Sowmiya Placeholder Photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text fade-on-scroll">
+                    <p>I have a strong educational foundation and a keen interest in developing projects that
+                        demonstrate creativity and problem-solving skills.</p>
+
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
+                            <div class="timeline-content">
+                                <h3>Education</h3>
+                                <p>Bachelor’s Degree in a relevant field (Placeholder University, Year).</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-icon"><i class="fas fa-briefcase"></i></div>
+                            <div class="timeline-content">
+                                <h3>Experience</h3>
+                                <p>Completed multiple internship and project experiences where I contributed to
+                                    collaborative and innovative work.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1: Neon Tic-Tac-Toe -->
+                <div class="project-card fade-on-scroll">
+                    <div class="project-img">
+                        <div class="placeholder-img"
+                            style="background: linear-gradient(135deg, #2b003b, #1E90FF); display: flex; flex-direction: column; align-items: center; justify-content: center; height: 200px; color: white;">
+                            <i class="fas fa-gamepad" style="font-size: 3rem; margin-bottom: 10px;"></i>
+                            <span style="font-weight: bold; letter-spacing: 1px;">Neon Tic-Tac-Toe</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Neon Tic-Tac-Toe</h3>
+                        <p>A futuristic, sci-fi themed game featuring glowing HUD elements, sound effects, and an
+                            unbeatable AI opponent.</p>
+                        <a href="#" class="btn btn-small">View Project</a>
+                    </div>
+                </div>
+
+                <!-- Project 2: Weather Dashboard -->
+                <div class="project-card fade-on-scroll delay-200">
+                    <div class="project-img">
+                        <div class="placeholder-img"
+                            style="background: linear-gradient(135deg, #1E90FF, #ffd700); display: flex; flex-direction: column; align-items: center; justify-content: center; height: 200px; color: white;">
+                            <i class="fas fa-cloud-sun" style="font-size: 3rem; margin-bottom: 10px;"></i>
+                            <span style="font-weight: bold; letter-spacing: 1px;">SkyCast Weather</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>SkyCast Weather</h3>
+                        <p>Real-time weather application utilizing OpenWeatherMap API with geolocation and dynamic
+                            background updates.</p>
+                        <a href="#" class="btn btn-small">View Project</a>
+                    </div>
+                </div>
+
+                <!-- Project 3: Corporate Landing Page -->
+                <div class="project-card fade-on-scroll delay-400">
+                    <div class="project-img">
+                        <div class="placeholder-img"
+                            style="background: linear-gradient(135deg, #000, #333); display: flex; flex-direction: column; align-items: center; justify-content: center; height: 200px; color: white;">
+                            <i class="fas fa-laptop-code" style="font-size: 3rem; margin-bottom: 10px;"></i>
+                            <span style="font-weight: bold; letter-spacing: 1px;">Corporate Landing Page</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Corporate Page</h3>
+                        <p>A fully responsive business landing page featuring dark/light mode toggle, smooth animations,
+                            and clean typography.</p>
+                        <a href="#" class="btn btn-small">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper fade-on-scroll">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder="Your Email">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                </form>
+
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Sowmiya. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
